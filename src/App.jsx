@@ -1,5 +1,6 @@
 import './App.css'
 import Header from "./components/MyHeader.jsx"
+import Main from "./components/MyMain.jsx"
 
 
 function App() {
@@ -8,6 +9,7 @@ function App() {
   return (
     <>
       <Header />
+      <Main />
     </>
   )
 }
